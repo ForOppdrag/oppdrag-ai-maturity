@@ -1,6 +1,11 @@
 # Oppdrag AI Maturity
 
-[![Launch assessment](https://img.shields.io/badge/Launch-AI_Maturity-C16A3E?style=for-the-badge)](https://foroppdrag.github.io/oppdrag-ai-maturity/)
+<p align="center"><a href="https://foroppdrag.github.io/oppdrag-ai-maturity/"><img src="https://raw.githubusercontent.com/ForOppdrag/ForOppdrag/main/assets/maturity.svg" width="100%" alt="Oppdrag AI Maturity"></a></p>
+
+<p align="center"><a href="https://foroppdrag.github.io/oppdrag-ai-maturity/"><img src="https://img.shields.io/badge/Launch-AI_Maturity-C16A3E?style=for-the-badge" alt="Launch AI Maturity"></a></p>
+
+<p align="center"><a href="SCIENCE.md">Scientific methodology</a> · <a href="LICENSE">License</a> · <a href="https://github.com/ForOppdrag/oppdrag-ai-maturity/actions">CI status</a> · <a href="https://github.com/ForOppdrag">Oppdrag Open Source Lab</a></p>
+
 
 **Free, open-source, literature-informed AI maturity self-assessment by [Oppdrag.tech](https://oppdrag.tech/).**
 
@@ -23,7 +28,7 @@ See [SCIENCE.md](SCIENCE.md) for formulas, six references, assumptions and valid
 Auto-évaluez votre maturité IA gratuitement, identifiez les lacunes et préparez une feuille de route. Aucun compte requis. Les résultats ne constituent pas un audit certifié.
 
 ## Deployment
-Enable GitHub Pages from `main`, `/ (root)`. The launch link becomes active after deployment.
+GitHub Pages is configured from `main`, `/ (root)`.
 
 ## Contributing / License
 Issues and pull requests welcome. Apache-2.0 for code and documentation; Oppdrag.tech name and branding do not grant trademark rights.

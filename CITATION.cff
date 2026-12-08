@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Oppdrag AI Maturity"
+type: software
+version: 0.1.0
+authors:
+  - name: "Oppdrag.tech"
+license: Apache-2.0
+repository-code: "https://github.com/ForOppdrag/oppdrag-ai-maturity"
